@@ -247,10 +247,10 @@ table.inv tr:has(td)>th{font-size:.875rem;font-weight:600;color:var(--navy);text
   .tg{grid-template-columns:repeat(3,1fr);gap:8px}.tg.c4{grid-template-columns:repeat(4,1fr)}
   .cc{padding:8px 8px 10px}.cc h3,.tg.c4 .cc h3{font-size:.95rem}.cc p{font-size:.8rem}.cc .facts b{font-size:1rem}.cc .facts{padding-top:8px}
   .cc.wide .fr-d{flex:0 0 30%}
-  .cc .fr-d{aspect-ratio:16/8.5}.cc .bd{padding:6px 4px 0;gap:3px}.cc .when{font-size:.65rem}.cc .ev{font-size:.62rem;padding-top:3px}.cc .more{font-size:.7rem;padding-top:4px}.cc .facts{padding-top:5px;margin-top:3px}.cc .facts span{font-size:.6rem}
+  .cc .fr-d{aspect-ratio:16/8.5}.cc .bd{padding:6px 4px 0;gap:3px}.cc .when{font-size:.8rem}.cc .ev{font-size:.8rem;padding-top:3px}.cc .more{font-size:.8rem;padding-top:4px}.cc .facts{padding-top:5px;margin-top:3px}.cc .facts span{font-size:.8rem}
   .cgrid .cc h3{font-size:1rem}.cgrid .cc .fr-d{aspect-ratio:16/8}
   .kpis{margin-top:20px}.kpis>div{padding:12px}.kpis .num{font-size:1.8rem;margin-bottom:4px}
-  .flow .st{padding:4px 8px;font-size:.75rem}
+  .flow .st{padding:4px 8px;font-size:.8rem}
   .fr-b{padding:6px}
   .fr-p{width:150px;border-width:6px;border-radius:22px}
   .cc,.kpis>div,.sys>div,tr,figure{break-inside:avoid}
