@@ -170,6 +170,9 @@ a.cc:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .flow .st.dk{background:#000;color:#fff}.flow .st.dk b{color:#fff}
 
 /* 작업 체계 */
+.orch{margin:24px 0 0}.orch svg{display:block;width:100%;height:auto;font-family:var(--sans)}.orch svg.v{display:none;max-width:420px;margin:0 auto}
+@media (max-width:700px){.orch svg.h{display:none}.orch svg.v{display:block}}
+@media print{.orch{margin-top:10px;break-inside:avoid}.orch svg.h{display:block;max-width:74%;margin:0 auto}.orch svg.v{display:none}#archive>.sec{break-inside:avoid}}
 .sys{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--gap);margin-top:24px}
 .sys>div{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-card);box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:8px;position:relative;min-width:0}
 .sys>div:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:50%;margin-top:-10px;width:12px;text-align:center;font-weight:600;color:var(--accent);z-index:1;line-height:20px;font-size:.875rem}
@@ -264,7 +267,7 @@ table.inv tr:has(td)>th{font-size:.875rem;font-weight:600;color:var(--navy);text
   .hero{padding:0 0 8px;grid-template-columns:1.3fr 1fr;gap:18px}
   .hero .pf{width:56px;height:56px}.hero h1{font-size:2.6rem;margin-top:14px}.cc .made{font-size:.8rem}
   .kpis{grid-template-columns:repeat(4,1fr);gap:8px}
-  .cgrid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .cgrid{grid-template-columns:repeat(3,1fr);gap:10px}
   .tg{grid-template-columns:repeat(3,1fr);gap:8px}.tg.c4{grid-template-columns:repeat(4,1fr)}
   .cc{padding:8px 8px 10px}.cc h3,.tg.c4 .cc h3{font-size:.95rem}.cc p{font-size:.8rem}.cc .facts b{font-size:1rem}.cc .facts{padding-top:8px}
   .cc.wide .fr-d{flex:0 0 30%}
