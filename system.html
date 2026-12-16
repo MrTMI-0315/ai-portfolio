@@ -7,64 +7,19 @@
 <title>오케스트레이션 구축 — 배수종</title>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dt">
 <header class="top"><div class="wrap"><a class="nm" href="index.html">배수종</a><nav aria-label="목차"><a href="index.html#system">← 오케스트레이션</a></nav></div></header>
 <main class="wrap page ">
-<section class="sec"><div><span class="idx">04 / 오케스트레이션</span><h1 class="h1">오케스트레이션 구축</h1></div><div><p class="h3">관제 세션 하나가 프로젝트별 세션에 작업을 배분하고, 보고를 취합해 사람에게 의사결정만 올립니다.</p></div></section>
-<div class="shots"><figure class="shot"><img src="img/card-control.webp" alt="관제 세션과 프로젝트 세션의 지시·보고 흐름" loading="lazy"><figcaption>관제 세션과 프로젝트 세션의 지시·보고 흐름</figcaption></figure></div>
+<header class="d-head"><p class="d-k">04 · 오케스트레이션</p><h1>오케스트레이션 구축</h1><p class="d-sub">관제 세션이 프로젝트 세션에 작업을 배분하고, 사람은 결정만 한다</p></header>
 <figure class="orch"><svg class="h" viewBox="0 0 1120 470" role="img" aria-labelledby="th"><title id="th">오케스트레이션 흐름: 사람이 지시하면 herdr 관제 세션이 프로젝트별 Claude·agy·codex 세션에 작업을 배분하고, 결과는 검증을 거쳐 게시되며 보고는 관제 세션으로 돌아옵니다.</title><defs><marker id="ahh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4C76FF"/></marker></defs><rect x="0" y="150" width="170" height="130" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="18" y="178" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">1 · 사람</text><text x="18" y="206" font-size="19" font-weight="700" fill="#153DBF">지시·승인</text><text x="18" y="232" font-size="13.5" fill="#545454">목표 지시</text><text x="18" y="252" font-size="13.5" fill="#545454">결정 질문에만 답</text><rect x="222" y="135" width="220" height="160" rx="16" fill="#153DBF" stroke="#153DBF"/><text x="240" y="163" font-size="12.5" font-weight="600" fill="#fff" opacity="0.8">2 · 관제</text><text x="240" y="191" font-size="19" font-weight="700" fill="#fff">herdr 관제 세션</text><text x="240" y="217" font-size="13.5" fill="#DCE4FF">세션 실행·작업 배분</text><text x="240" y="237" font-size="13.5" fill="#DCE4FF">보고 취합 · 결정 상신</text><rect x="500" y="20" width="240" height="110" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="518" y="48" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">3 · 프로젝트 세션</text><text x="518" y="76" font-size="19" font-weight="700" fill="#153DBF">Claude 세션</text><text x="518" y="102" font-size="13.5" fill="#545454">프로젝트별 구현·문서</text><rect x="500" y="160" width="240" height="110" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="518" y="188" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">3 · 프로젝트 세션</text><text x="518" y="216" font-size="19" font-weight="700" fill="#153DBF">agy 세션</text><text x="518" y="242" font-size="13.5" fill="#545454">비평·윤문</text><rect x="500" y="300" width="240" height="110" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="518" y="328" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">3 · 프로젝트 세션</text><text x="518" y="356" font-size="19" font-weight="700" fill="#153DBF">codex 세션</text><text x="518" y="382" font-size="13.5" fill="#545454">구현·교차 검토</text><rect x="800" y="135" width="320" height="160" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="818" y="163" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">4 · 검증·게시</text><text x="818" y="191" font-size="19" font-weight="700" fill="#153DBF">점검 → 게시</text><text x="818" y="217" font-size="13.5" fill="#545454">점검 스크립트 0건 · 화면 대조</text><text x="818" y="237" font-size="13.5" fill="#545454">승인 후 웹·PDF·덱 게시</text><path d="M172 215 L218 215" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahh)"/><path d="M444 215 C470 215 470 75 496 75" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahh)"/><path d="M444 215 C470 215 470 215 496 215" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahh)"/><path d="M444 215 C470 215 470 355 496 355" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahh)"/><path d="M742 75 C770 75 770 215 796 215" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahh)"/><path d="M742 215 C770 215 770 215 796 215" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahh)"/><path d="M742 355 C770 355 770 215 796 215" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahh)"/><path d="M960 297 L960 452 L332 452 L332 299" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahh)" stroke-dasharray="5 5"/><text x="646" y="444" font-size="12.5" font-weight="600" fill="#153DBF" text-anchor="middle">보고: result / needs input / failed</text></svg><svg class="v" viewBox="0 0 384 880" role="img" aria-labelledby="tv"><title id="tv">오케스트레이션 흐름: 사람이 지시하면 herdr 관제 세션이 프로젝트별 Claude·agy·codex 세션에 작업을 배분하고, 결과는 검증을 거쳐 게시되며 보고는 관제 세션으로 돌아옵니다.</title><defs><marker id="ahv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4C76FF"/></marker></defs><rect x="0" y="0" width="336" height="108" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="18" y="28" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">1 · 사람</text><text x="18" y="56" font-size="19" font-weight="700" fill="#153DBF">지시·승인</text><text x="18" y="82" font-size="13.5" fill="#545454">목표 지시 · 결정 질문에만 답</text><rect x="0" y="150" width="336" height="128" rx="16" fill="#153DBF" stroke="#153DBF"/><text x="18" y="178" font-size="12.5" font-weight="600" fill="#fff" opacity="0.8">2 · 관제</text><text x="18" y="206" font-size="19" font-weight="700" fill="#fff">herdr 관제 세션</text><text x="18" y="232" font-size="13.5" fill="#DCE4FF">세션 실행·작업 배분</text><text x="18" y="252" font-size="13.5" fill="#DCE4FF">보고 취합 · 결정 상신</text><rect x="0" y="318" width="336" height="392" rx="20" fill="none" stroke="#4C76FF" stroke-dasharray="5 5"/><text x="168" y="342" font-size="12.5" font-weight="600" fill="#153DBF" text-anchor="middle">3 · 프로젝트 세션 (병렬)</text><rect x="14" y="356" width="308" height="104" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="32" y="384" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">프로젝트별</text><text x="32" y="412" font-size="19" font-weight="700" fill="#153DBF">Claude 세션</text><text x="32" y="438" font-size="13.5" fill="#545454">프로젝트별 구현·문서</text><rect x="14" y="474" width="308" height="104" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="32" y="502" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">프로젝트별</text><text x="32" y="530" font-size="19" font-weight="700" fill="#153DBF">agy 세션</text><text x="32" y="556" font-size="13.5" fill="#545454">비평·윤문</text><rect x="14" y="592" width="308" height="104" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="32" y="620" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">프로젝트별</text><text x="32" y="648" font-size="19" font-weight="700" fill="#153DBF">codex 세션</text><text x="32" y="674" font-size="13.5" fill="#545454">구현·교차 검토</text><rect x="0" y="748" width="336" height="128" rx="16" fill="#fff" stroke="#D6DEF6"/><text x="18" y="776" font-size="12.5" font-weight="600" fill="#153DBF" opacity="1">4 · 검증·게시</text><text x="18" y="804" font-size="19" font-weight="700" fill="#153DBF">점검 → 게시</text><text x="18" y="830" font-size="13.5" fill="#545454">점검 스크립트 0건 · 화면 대조</text><text x="18" y="850" font-size="13.5" fill="#545454">승인 후 웹·PDF·덱 게시</text><path d="M168 110 L168 146" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahv)"/><path d="M168 280 L168 316" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahv)"/><path d="M168 712 L168 744" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahv)"/><path d="M338 812 C378 812 378 214 340 214" stroke="#4C76FF" stroke-width="2" fill="none" marker-end="url(#ahv)" stroke-dasharray="5 5"/></svg></figure>
-<section class="sec sub"><div><h2 class="h2">구성 요소 표</h2></div><div><p class="small muted">직접 만든 도구, 예약 작업, 규칙입니다.</p></div></section>
 
-  <div class="card tbl">
-    <div class="invwrap">
-    <div class="invwrap"><table class="inv">
-      <thead><tr><th>이름</th><th>종류</th><th>역할</th></tr></thead>
-      <tbody>
-        <tr><td><span class="mine"></span>work-fleet</td><td>CLI</td><td>프로젝트별 Claude 세션 실행 및 현황 파악 지시</td></tr>
-        <tr><td><span class="mine"></span>kakao-me</td><td>CLI</td><td>터미널에서 카카오톡 "나에게 보내기"</td></tr>
-        <tr><td><span class="mine"></span>oc-spend</td><td>CLI</td><td>OpenCode 월 예산 대비 지출 합산</td></tr>
-        <tr><td><span class="mine"></span>slack-confirm</td><td>훅</td><td>Slack 게시 전 원문 확인 및 미승인 전송 차단</td></tr>
-        <tr><td><span class="mine"></span>delegate-guard</td><td>훅</td><td>메인 세션의 직접 읽기 분량을 측정해 하위 에이전트 위임 권고(테스트 포함)</td></tr>
-        <tr><td><span class="mine"></span>load-handoff</td><td>훅</td><td>대화 초기화 후 직전 인계 문서를 한 번 주입</td></tr>
-        <tr><td><span class="mine"></span>scout</td><td>에이전트</td><td>Haiku · 긴 파일·로그 1차 요약</td><td rowspan="5">역할별 모델 분담</td></tr>
-        <tr><td><span class="mine"></span>explorer</td><td>에이전트</td><td>Sonnet · 저장소 탐색, 결론만 반환</td></tr>
-        <tr><td><span class="mine"></span>worker</td><td>에이전트</td><td>Sonnet · 범위 정해진 구현</td></tr>
-        <tr><td><span class="mine"></span>researcher</td><td>에이전트</td><td>Sonnet · 외부 문서 조사</td></tr>
-        <tr><td><span class="mine"></span>reader</td><td>에이전트</td><td>Sonnet · 작성 맥락 없이 독립 검토</td></tr>
-      </tbody>
-    </table></div>
-    </div>
-  </div>
-  <div class="card tbl">
-    <div class="invwrap">
-    <div class="invwrap"><table class="inv">
-      <thead><tr><th>이름</th><th>종류</th><th>역할</th><th>주기</th></tr></thead>
-      <tbody>
-        <tr><td><span class="mine"></span>morning-wire</td><td>예약</td><td>뉴스 브리핑 수집·편집·게시</td><td>하루 3회</td></tr>
-        <tr><td><span class="mine"></span>chehumdan-alert</td><td>예약</td><td>체험단 공고 점수화 → 카카오톡</td><td>하루 2회</td></tr>
-        <tr><td><span class="mine"></span>print-sync</td><td>예약</td><td>3D 프린터 출력 기록·원가 자동 수집</td><td>10분마다</td></tr>
-        <tr><td><span class="mine"></span>reminder</td><td>예약</td><td>일회성 카카오톡 알림 (실행 후 스스로 삭제)</td><td>1회</td></tr>
-        <tr><td><span class="mine"></span>CLAUDE.md</td><td>규칙</td><td>가정 밝히기 · 최소 변경 · 실행으로 검증 · 외부 전송 승인 · 결론 먼저 보고</td><td>모든 세션</td></tr>
-        <tr><td><span class="mine"></span>메모리</td><td>규칙</td><td>프로젝트별 피드백·결정 기록</td><td>세션 시작</td></tr>
-        <tr><td>claude-mem</td><td>외부+설정</td><td>세션을 관찰해 다음 세션에 맥락 회수</td><td>상시</td></tr>
-        <tr><td>herdr</td><td>외부+설정</td><td>탭마다 에이전트 세션, 승인 대기 세션을 위로 정렬</td><td>상시</td></tr>
-        <tr><td>커넥터</td><td>외부</td><td>Slack · Canva · Drive · Notion, 브라우저 자동화</td><td>필요 시</td></tr>
-      </tbody>
-    </table></div>
-    </div>
-    <p class="label" style="padding:4px 12px 8px;margin:0"><span class="mine"></span>= 직접 제작 · 나머지는 설치 후 설정만 직접 구성</p>
-  </div>
-<section class="sec sub"><div><h2 class="h2">강의자료 제작 흐름</h2></div><div><p class="small muted">스킬을 연계해 덱을 제작하는 절차입니다.</p></div></section>
-<div class="sys s4">
-  <div><span class="lv">기획 · 설치 스킬 활용</span><span class="nm">ppt-content-planning</span><span class="it">원본 → 장표 명세</span></div>
-  <div><span class="lv">디자인</span><span class="nm">ds-from-reference · font-forge</span><span class="it">레퍼런스 → 토큰 · 글꼴</span></div>
-  <div class="ink"><span class="lv">제작</span><span class="nm">make-deck · ppt-automation</span><span class="it">HTML 덱 → PDF · PPTX</span></div>
-  <div><span class="lv">배포</span><span class="nm">ppt-starter</span><span class="it">스킬 4종 묶음 플러그인</span></div>
-</div>
+<section class="d-sec"><h2><i>01</i>구성 요소</h2><table class="d-tbl"><tr><th>work-fleet</th><td>프로젝트별 Claude 세션 실행·현황 파악 CLI</td></tr><tr><th>slack-confirm</th><td>Slack 게시 전 원문 확인·미승인 전송 차단 훅</td></tr><tr><th>delegate-guard</th><td>직접 읽기 분량 측정, 위임 권고 훅</td></tr><tr><th>load-handoff</th><td>초기화 후 직전 인계 문서 주입 훅</td></tr><tr><th>하위 에이전트</th><td>scout·explorer·worker·researcher·reader, 역할별 분담</td></tr></table></section>
+<section class="d-sec"><h2><i>02</i>예약 작업</h2><table class="d-tbl"><tr><th>morning-wire</th><td>뉴스 브리핑 수집·편집·게시</td></tr><tr><th>chehumdan-alert</th><td>체험단 공고 점수화 → 카카오톡</td></tr><tr><th>print-sync</th><td>3D 프린터 출력 기록·원가 수집</td></tr><tr><th>reminder</th><td>일회성 카카오톡 알림</td></tr></table></section>
+<section class="d-sec"><h2><i>03</i>강의자료 제작 흐름</h2><div class="d-flow"><div><b>기획</b><span>원본 → 장표 명세</span></div><div><b>디자인</b><span>레퍼런스 → 토큰·글꼴</span></div><div><b>제작</b><span>HTML 덱 → PDF·PPTX</span></div><div><b>배포</b><span>ppt-starter 묶음</span></div></div></section>
 
-<p><a class="back" href="index.html#system">← 오케스트레이션</a></p>
+<a class="back" href="index.html#system">← 오케스트레이션</a>
 
 </main>
-<footer class="foot"><div class="wrap"><div class="who"><b>배수종</b><div class="aff"><img class="wb" src="fonts/willbyte-logo.svg" alt="Willbyte"><span>AI 활용 강사 · 경북대학교 국어국문학과 (휴학 중)</span></div><p class="small muted" style="margin:6px 0 0">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="portfolio.pdf">포트폴리오 PDF</a> · <a href="https://mrtmi-0315.github.io/ai-portfolio/">웹 포트폴리오</a></p></div></div></footer>
+<footer class="foot"><div class="wrap"><div class="who"><b>배수종</b><div class="aff"><img class="wb" src="fonts/willbyte-logo.svg" alt="Willbyte"><span>개발 리드 · 교육 총괄 · 경북대학교 국어국문학과</span></div><p class="small muted" style="margin:6px 0 0">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="https://mrtmi-0315.github.io/ai-portfolio/">웹 포트폴리오</a></p></div></div></footer>
 </body>
 </html>

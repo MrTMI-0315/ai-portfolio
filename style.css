@@ -68,7 +68,8 @@ h1,h2,h3,h4,h5{margin:0;font-weight:700;letter-spacing:-.03em;color:var(--navy)}
 .hero .aff i{width:1px;height:14px;background:var(--border)}
 .hero h1{font-size:clamp(3rem,8vw,5.25rem);line-height:1;letter-spacing:-.04em}
 .hero .role{font-size:1.25rem;font-weight:600;color:var(--accent);margin:10px 0 18px}
-.hero .lede{font-size:1.1875rem;line-height:1.6;font-weight:500;max-width:30em;color:var(--text)}
+.hero .lede{font-size:1.1875rem;line-height:1.6;font-weight:500;max-width:42em;color:var(--text);word-break:keep-all;text-wrap:pretty}
+.hero .lede span{display:block}
 .hero .lede b{color:var(--navy)}
 .hero .cta{display:inline-flex;margin-top:24px;height:46px;align-items:center;padding:0 22px;border-radius:999px;background:var(--accent-strong);color:#fff;font-weight:600;text-decoration:none;font-size:.9375rem}
 .hero .cta:hover{background:var(--navy);filter:brightness(.92)}
@@ -281,4 +282,66 @@ table.inv tr:has(td)>th{font-size:.875rem;font-weight:600;color:var(--navy);text
   .cc,.kpis>div,.sys>div,tr,figure{break-inside:avoid}
   h2,h3,.sec .h1{break-after:avoid}
   .tg:not(.c4) .cc .fr-d{aspect-ratio:16/6.5}
+}
+
+/* ── 상세 페이지 (design-guide/product-ui: 회백색 바탕, 1px 선, 로열 블루 한 색) ── */
+body.dt{--bg:#F1F1EF;--pri:#0F4FD9;--soft:#DCE6FB;--line:#D6D8DC;--ink:#111214;--mut:#4B4D53;background:var(--bg);color:var(--ink);word-break:keep-all}
+.dt main.page{max-width:920px;padding-top:40px;padding-bottom:64px}
+.dt .d-k{font-size:.8125rem;font-weight:600;letter-spacing:.04em;color:var(--pri);margin:0}
+.dt .d-head h1{font-size:clamp(1.75rem,3.6vw,2.375rem);line-height:1.2;font-weight:800;color:var(--ink);margin:8px 0 10px;letter-spacing:-.01em}
+.dt .d-sub{font-size:1.0625rem;line-height:1.55;color:var(--mut);margin:0;max-width:40em}
+.dt .d-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin:28px 0 0}
+.dt .d-facts>div{padding:16px 16px 14px 0;border-left:1px solid var(--line);padding-left:16px}
+.dt .d-facts>div:first-child{border-left:0;padding-left:0}
+.dt .d-facts b{display:block;font-size:1.75rem;line-height:1.1;font-weight:800;color:var(--pri)}
+.dt .d-facts b small{font-size:.9rem;font-weight:700;margin-left:2px}
+.dt .d-facts span{display:block;font-size:.8125rem;color:var(--mut);margin-top:6px}
+.dt .d-hero{margin:28px 0 0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.dt .d-hero img{display:block;width:100%;height:auto}
+.dt .d-hero figcaption,.dt .d-gal figcaption{font-size:.8125rem;color:var(--mut);padding:10px 14px;border-top:1px solid var(--line);background:#fff}
+.dt .d-sec{margin:44px 0 0}
+.dt .d-sec>h2{display:flex;align-items:baseline;gap:10px;font-size:1.125rem;font-weight:700;color:var(--ink);margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.dt .d-sec>h2 i{font-style:normal;font-size:.75rem;font-weight:700;color:var(--pri)}
+.dt .d-sec>p{font-size:1rem;line-height:1.65;margin:0;max-width:44em}
+.dt .d-flow{display:flex;gap:0;align-items:stretch;counter-reset:f}
+.dt .d-flow>div{flex:1;position:relative;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 14px 12px;margin-right:22px;min-width:0}
+.dt .d-flow>div:last-child{margin-right:0;background:var(--pri);border-color:var(--pri);color:#fff}
+.dt .d-flow>div:not(:last-child)::after{content:"";position:absolute;right:-22px;top:50%;width:22px;height:1px;background:var(--ink)}
+.dt .d-flow>div:not(:last-child)::before{content:"";position:absolute;right:-22px;top:50%;margin-top:-4px;border:4px solid transparent;border-left:6px solid var(--ink);border-right:0}
+.dt .d-flow b{display:block;font-size:.9375rem;font-weight:700}
+.dt .d-flow span{display:block;font-size:.8125rem;line-height:1.45;margin-top:4px;color:var(--mut)}
+.dt .d-flow>div:last-child span{color:#E6ECFB}
+.dt .d-time{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n,5),1fr);position:relative}
+.dt .d-time::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:var(--soft)}
+.dt .d-time li{position:relative;padding:26px 10px 0 0}
+.dt .d-time li::before{content:"";position:absolute;left:0;top:1px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--pri);box-sizing:border-box}
+.dt .d-time time{display:block;font-size:.75rem;font-weight:700;color:var(--pri)}
+.dt .d-time b{display:block;font-size:.9375rem;font-weight:700;margin-top:4px;line-height:1.35}
+.dt .d-time span{display:block;font-size:.8125rem;color:var(--mut);margin-top:3px;line-height:1.4}
+.dt .d-bars{display:grid;gap:8px}
+.dt .d-bars>div{display:grid;grid-template-columns:72px 1fr 56px;align-items:center;gap:10px;font-size:.8125rem}
+.dt .d-bars i{display:block;height:14px;border-radius:2px;background:var(--pri);width:calc(var(--v) * 1%)}
+.dt .d-bars em{font-style:normal;font-weight:700;text-align:right}
+.dt .d-bars span{color:var(--mut)}
+.dt .d-tbl{width:100%;border-collapse:collapse;font-size:.875rem;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.dt .d-tbl th,.dt .d-tbl td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+.dt .d-tbl th{width:28%;font-weight:600;color:var(--mut);background:#FAFAF9}
+.dt .d-tbl tr:last-child>*{border-bottom:0}
+.dt .d-gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.dt .d-gal figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.dt .d-gal img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;background:#fff}
+.dt .d-ask{margin:48px 0 0;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:8px;font-size:.9375rem}
+.dt .d-ask a{color:var(--pri);font-weight:700}
+.dt .back{display:inline-block;margin-top:24px;font-size:.875rem;color:var(--mut)}
+@media (max-width:700px){
+  .dt .d-flow{flex-direction:column}
+  .dt .d-flow>div{margin:0 0 22px}
+  .dt .d-flow>div:not(:last-child)::after{right:auto;left:24px;top:auto;bottom:-22px;width:1px;height:22px}
+  .dt .d-flow>div:not(:last-child)::before{right:auto;left:20px;top:auto;bottom:-22px;margin:0;border:4px solid transparent;border-top:6px solid var(--ink);border-bottom:0}
+  .dt .d-time{grid-template-columns:1fr;padding-left:24px}
+  .dt .d-time::before{left:6px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .dt .d-time li{padding:0 0 18px}
+  .dt .d-time li::before{left:-24px;top:2px}
+  .dt .d-facts{grid-template-columns:1fr 1fr}
+  .dt .d-facts>div:nth-child(odd){border-left:0;padding-left:0}
 }

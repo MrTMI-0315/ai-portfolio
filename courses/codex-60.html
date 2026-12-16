@@ -7,80 +7,34 @@
 <title>60분 안에 Codex 실습하기 — 배수종</title>
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="dt">
 <header class="top"><div class="wrap"><a class="nm" href="../index.html">배수종</a><nav aria-label="목차"><a href="../index.html#courses">← 강의 실적 목록</a></nav></div></header>
 <main class="wrap page ">
-<section class="sec"><div><span class="idx">COURSE / codex-60</span><h1 class="h1">60분 안에<br>Codex 실습하기</h1></div><div><p class="h3">처음 쓰는 사람도 한 문장으로 Codex 환경을 세팅하고, 한파쉼터 찾기 화면 제작부터 해커톤 제출 연습까지 60분 안에 마치도록 설계한 입문 과정입니다.</p></div></section>
+<header class="d-head"><p class="d-k">강의 실적 · 공동 강의 · 2026.12.05</p><h1>60분 안에 Codex 실습하기</h1><p class="d-sub">한 문장 세팅부터 첫 화면 제작, 제출 연습까지 60분</p></header>
+<div class="d-facts"><div><b>60<small>분</small></b><span>1회 · 10:00–11:00</span></div><div><b>40<small>명</small></b><span>입문반 수강생</span></div><div><b>67<small>쪽</small></b><span>강의 덱</span></div><div><b>1/3</b><span>1부 강사 3인 중 1인</span></div></div>
+<figure class="d-hero"><img src="../img/courses-codex-60-01.webp" alt="강의 순서 장표: 60분을 시각별로 나눈 진행표"><figcaption>60분 진행표</figcaption></figure>
 
-<section class="sec"><div><span class="idx">01</span><h2 class="h2">설계 배경</h2></div><div></div></section>
-<ul class="sq prob">
-  <li><b>초기 설치·세팅에 소요되는 시간 부담</b><span>→ 한 문장으로 Codex 환경을 세팅하는 키트와 설치 가이드 제공</span></li>
-  <li><b>코딩 경험이 적은 참가자의 제한 시간 내 제출 부담</b><span>→ 60분 내 첫 화면(한파쉼터 찾기) 제작 및 30분 제출 루틴 카드 기반 제출 연습 완료</span></li>
-</ul>
+<section class="d-sec"><h2><i>01</i>시간 배분</h2>
+<ol class="d-time" style="--n:7">
+<li><time>10:01</time><b>앱 설치</b><span>ChatGPT 데스크톱</span></li>
+<li><time>10:07</time><b>같이 세팅</b><span>로그인 · 폴더 · 권한</span></li>
+<li><time>10:14</time><b>키트 세팅</b><span>한 문장으로 설치</span></li>
+<li><time>10:20</time><b>한파쉼터 찾기</b><span>강사 라이브 시연</span></li>
+<li><time>10:43</time><b>제출 연습</b><span>제출.zip 만들기</span></li>
+<li><time>10:47</time><b>30분 한 바퀴</b><span>계획 · 제출 · 마감</span></li>
+<li><time>10:51</time><b>대회 준비</b><span>대회 프로젝트 열기</span></li>
+</ol></section>
 
-<section class="sec"><div><span class="idx">02</span><h2 class="h2">산출물</h2></div><div></div></section>
-<h3 class="subh">회차별 산출물</h3>
-<div class="invwrap"><table class="inv">
-  <tr><th>구간</th><th>날짜·시각</th><th>주제</th><th>실습</th><th>산출물</th></tr>
-  <tr><td>1</td><td>12/5 10:01</td><td>앱 설치 · 도구와 외주화 이야기</td><td>ChatGPT 데스크톱 앱 설치(받는 동안 도구·Codex가 무엇을 보고 일하는지 설명)</td><td>앱 설치 완료</td></tr>
-  <tr><td>2</td><td>10:07</td><td>같이 세팅</td><td>로그인 → Codex 선택 → 작업 폴더 → 프로젝트 → 권한 「나 대신 승인」 → Codex 기본 모델 · 추론 Medium</td><td>연습 프로젝트(hackathon-practice)</td></tr>
-  <tr><td>3</td><td>10:14</td><td>키트 세팅</td><td>한 문장 보내기 → 규칙·스킬·역할 설치 → 새 채팅에서 설치 확인</td><td>규칙 · 스킬 12개 · 역할 2개 설치</td></tr>
-  <tr><td>4</td><td>10:20</td><td>한파쉼터 찾기 실습</td><td>공공데이터 CSV(43곳) 받기 → 정하기 → 말하기 → 계획 보고 만들기 → 눌러 보기 → 고치기 → UI 다듬기 (강사 라이브 시연 중심)</td><td>동 이름으로 쉼터를 찾는 화면 1개(index.html)</td></tr>
-  <tr><td>5</td><td>10:43</td><td>제출 연습</td><td>제출 프롬프트 복사 → 제출.zip 위치 확인 → 사이트 업로드 칸까지(11:00 전이라 제출 버튼은 누르지 않음)</td><td>제출.zip 만드는 법</td></tr>
-  <tr><td>6</td><td>10:47</td><td>30분 한 바퀴</td><td>구간 안 시간 쓰는 법(:00 계획 · :20 제출 프롬프트 · :25 마감), 점수 보고 고치는 문장</td><td>피드백 돌리기 프롬프트 2개</td></tr>
-  <tr><td>7</td><td>10:51</td><td>디자인 · 대회 준비</td><td>11시에 쓸 대회 프로젝트 열고 대기(디자인·데이터 참고 자료는 부록 20쪽)</td><td>대회용 프로젝트 폴더</td></tr>
-</table></div>
-<h3 class="subh">수업 화면</h3>
-<div class="shots">
-  <figure class="shot"><img src="../img/courses-codex-60-01.webp" alt="강의 순서 장표: 10:01 앱 설치부터 10:51 디자인·대회 준비까지 시각별 진행표"><figcaption>강의 순서(15쪽): 60분을 시각별로 나눈 진행표</figcaption></figure>
-  <figure class="shot"><img src="../img/courses-codex-60-02.webp" alt="키트 세팅 장표: hackathon-kit.zip을 받아 Codex에 한 문장을 보내는 3단계"><figcaption>세팅 11(27쪽): 한 문장으로 키트 설치</figcaption></figure>
-  <figure class="shot"><img src="../img/courses-codex-60-03.webp" alt="설치 확인 장표: Codex가 보여 준 스킬 표와 규칙·역할 요약"><figcaption>세팅 13(30쪽): 스킬 12개·규칙·역할 설치 확인 화면</figcaption></figure>
-  <figure class="shot"><img src="../img/courses-codex-60-04.webp" alt="실습 4 장표: Codex가 먼저 정리한 한파쉼터 찾기 계획"><figcaption>실습 4(36쪽): 계획을 먼저 보고 "좋아, 만들어 줘"</figcaption></figure>
-  <figure class="shot"><img src="../img/courses-codex-60-05.webp" alt="실습 7 장표: 다듬기 전과 후의 한파쉼터 찾기 화면 비교"><figcaption>실습 7(40쪽): 같은 기능, 다듬기 전후 화면 비교</figcaption></figure>
-  <figure class="shot"><img src="../img/courses-codex-60-06.webp" alt="제출 4 장표: 30분마다 제출하고 피드백으로 수정하는 6구간 흐름과 프롬프트"><figcaption>제출 4(45쪽): 30분 구간마다 점수 보고 고치는 흐름</figcaption></figure>
-</div>
-<h3 class="subh">결과</h3>
-<ul class="sq">
-  <li>준비 산출물: 덱 67쪽, 키트 371개 파일, 배포 zip, 강의 PDF, 30분 제출 루틴 카드, 설치 가이드.</li>
-  <li>리허설 시간(12/3 맥 시험, 스크래치 홈): 세팅 한 문장 84초 · 설치 확인 33초 · 계획 33초 · 만들기 92초 · 고치기 54초. 12/4 재시험(CLI, 새 zip)에서는 세팅 51초.</li>
-  <li>12/4 시강(리허설) 피드백을 덱 v59에 반영했습니다(사례 교체, 설치 앞당김, 키트 폴더 한글화 등).</li>
-</ul>
+<section class="d-sec"><h2><i>02</i>작업 흐름</h2>
+<div class="d-flow"><div><b>정하기</b><span>공공데이터 CSV 받기</span></div><div><b>계획 보기</b><span>Codex가 계획 먼저 정리</span></div><div><b>만들기</b><span>눌러 보고 고치기</span></div><div><b>다듬기·제출</b><span>UI 다듬기, 제출.zip</span></div></div></section>
 
-<section class="sec"><div><span class="idx">03</span><h2 class="h2">형식·시간</h2></div><div></div></section>
-<div class="kpis">
-  <div><span class="num">60<small>분</small></span><span class="label">2026-12-05 (토) 10:00–11:00 · 1회</span></div>
-  <div><span class="num">40<small>명</small></span><span class="label">입문반 수강생 (행사 전체 교육생 102명)</span></div>
-  <div class="ink"><span class="num">67<small>쪽</small></span><span class="label">강의 덱 · 키트 371개 파일</span></div>
-  <div class="grey"><span class="num">1<small>/3</small></span><span class="label">1부 강사 3인 중 1인 (입문반 강의)</span></div>
-</div>
-<div class="invwrap"><table class="inv">
-  <tr><th>대상</th><td>대학 주관 AI·로보틱스 해커톤에 참가한 교육생 중 입문반 (각자 노트북 지참, 코딩 경험이 적은 참가자 전제)</td></tr>
-  <tr><th>장소 유형</th><td>대학 시설 안 교실 · 각자 노트북 · 교실 TV(운영사무국 순위 화면)</td></tr>
-  <tr><th>역할</th><td>강의 설계 · 덱·키트·배포물 제작 · 1부 입문반 강의 (공동 진행 구조: 1부 강사 3인)</td></tr>
-  <tr><th>이어지는 일정</th><td>11:00–14:00 1라운드(30분마다 제출, 6구간) · 강의는 라운드 직전 60분이며 라운드 운영은 운영사무국 담당</td></tr>
-</table></div>
-<h3 class="subh">AI 도구와 운영 방식</h3>
-<ul class="sq">
-  <li>도구: ChatGPT 데스크톱 앱의 Codex. 모델은 Codex 기본 모델, 추론 Medium으로 통일하고 권한은 「나 대신 승인」으로 두어 확인 창 때문에 흐름이 끊기지 않게 했습니다.</li>
-  <li>한 문장 세팅: 단체 채팅방으로 배포한 hackathon-kit.zip의 압축 해제·읽기·진행을 Codex에 지시하면 규칙·스킬 12개·역할 2개(builder, advisor)가 설치됩니다.</li>
-  <li>키트: 371개 파일. 스킬 12 · 디자인 시스템 6 · 에이전트 역할 2 · 프롬프트 21(수업용 10 + 대회용 11). 참가자가 여는 폴더는 한글 이름으로 바꿨습니다.</li>
-  <li>배포물: 30분 제출 루틴 카드, 맥·윈도 설치 가이드, 치트시트, 프롬프트 카드, 사전 공지.</li>
-  <li>진행 원칙: 덱 장표마다 시각 태그를 표기해 일정이 지연되면 설명을 축소하고, 강사 시연 장표에는 「라이브 시연」을 표시했습니다. 진행이 막힌 참가자는 손을 들어 보조 진행자의 지원을 받는 구조입니다.</li>
-  <li>안전: 인증 정보를 입력하지 않고, 키트 시험은 실제 홈이 아닌 스크래치 환경에서 했습니다.</li>
-</ul>
-<div class="flow">
-  <div class="st dk"><b>Claude Code · 관제</b>기획 보고서 → 결정 사항 기록 → 덱·키트 제작</div><div class="ar"></div>
-  <div class="par"><div class="st"><b>agy · Gemini</b>기획·키트 덱 검토</div><div class="st"><b>Codex</b>키트를 실제로 실행해 시험</div></div><div class="ar"></div>
-  <div class="st"><b>리허설 (12/4)</b>스크래치 맥에서 구간별 시간 측정 · 피드백 반영</div><div class="ar"></div>
-  <div class="st hi"><b>수업 (12/5)</b>입문반 60분 → 1라운드</div>
-</div>
+<section class="d-sec"><h2><i>03</i>수업 화면</h2>
+<div class="d-gal"><figure><img src="../img/courses-codex-60-05.webp" alt="실습 7 장표: 다듬기 전과 후의 한파쉼터 찾기 화면 비교"><figcaption>다듬기 전후 화면 비교</figcaption></figure><figure><img src="../img/courses-codex-60-06.webp" alt="제출 4 장표: 30분마다 제출하고 피드백으로 수정하는 흐름"><figcaption>30분 구간마다 점수 보고 고치는 흐름</figcaption></figure></div></section>
 
-<section class="sec"><div><span class="idx">04</span><h2 class="h2">문의</h2></div><div></div></section>
-<p class="ask">이 과정의 강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="../portfolio.pdf">포트폴리오 PDF</a></p>
-
-<p><a class="back" href="../index.html#courses">← 목록으로</a></p>
+<p class="d-ask">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a></p>
+<a class="back" href="../index.html#courses">← 강의 실적 목록</a>
 
 </main>
-<footer class="foot"><div class="wrap"><div class="who"><b>배수종</b><div class="aff"><img class="wb" src="../fonts/willbyte-logo.svg" alt="Willbyte"><span>AI 활용 강사 · 경북대학교 국어국문학과 (휴학 중)</span></div><p class="small muted" style="margin:6px 0 0">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="../portfolio.pdf">포트폴리오 PDF</a> · <a href="https://mrtmi-0315.github.io/ai-portfolio/">웹 포트폴리오</a></p></div></div></footer>
+<footer class="foot"><div class="wrap"><div class="who"><b>배수종</b><div class="aff"><img class="wb" src="../fonts/willbyte-logo.svg" alt="Willbyte"><span>개발 리드 · 교육 총괄 · 경북대학교 국어국문학과</span></div><p class="small muted" style="margin:6px 0 0">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="https://mrtmi-0315.github.io/ai-portfolio/">웹 포트폴리오</a></p></div></div></footer>
 </body>
 </html>

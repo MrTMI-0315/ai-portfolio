@@ -7,85 +7,35 @@
 <title>Vibe Manufacturing 브레드보드 게임기 — 배수종</title>
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="dt">
 <header class="top"><div class="wrap"><a class="nm" href="../index.html">배수종</a><nav aria-label="목차"><a href="../index.html#courses">← 강의 실적 목록</a></nav></div></header>
 <main class="wrap page ">
-<section class="sec"><div><span class="idx">COURSE / vibe-manufacturing</span><h1 class="h1">Vibe Manufacturing 브레드보드 게임기</h1></div><div><p class="h3">배선은 손으로, 코드는 AI에게 맡기는 8주 과정입니다. 학생이 Pico 게임기를 직접 배선하고, 요청 문장으로 자기 게임을 만들어 올립니다.</p></div></section>
+<header class="d-head"><p class="d-k">강의 실적 · 2026.12.09 – 2027.01.27 (진행 중)</p><h1>Vibe Manufacturing 브레드보드 게임기</h1><p class="d-sub">배선은 손으로, 코드는 AI에게 맡기는 8주 과정</p></header>
+<div class="d-facts"><div><b>8<small>주</small></b><span>수요일 13:10–15:00</span></div><div><b>9<small>명</small></b><span>고등학생 (수강신청 기준)</span></div><div><b>35<small>가닥</small></b><span>학생이 꽂는 배선</span></div><div><b>1<small>주</small></b><span>진행 (12/15 기준)</span></div></div>
+<figure class="d-hero"><img src="../img/courses-vibe-manufacturing-06.webp" alt="35가닥을 배선한 시제품. 컬러 화면에 게임 화면이 켜져 있음"><figcaption>시제품 · 35가닥 배선 후 게임 실행</figcaption></figure>
 
-<section class="sec"><div><span class="idx">01</span><h2 class="h2">설계 배경</h2></div><div></div></section>
-<ul class="sq prob">
-  <li><b>화면 안에서 끝나는 기존 AI 코딩 수업</b><span>→ 손으로 배선한 Pico 게임기에 요청 문장으로 제작한 개인 게임 탑재</span></li>
-  <li><b>원리 이해 없는 단순 배선 따라 하기</b><span>→ 슬라이더로 저항·전류를 확인하고 3D 실습 앱에서 사전 배선한 뒤 실물 배선 진행</span></li>
-</ul>
+<section class="d-sec"><h2><i>01</i>주차별 일정</h2>
+<ol class="d-time" style="--n:8">
+<li><time>12/9</time><b>브레드보드·LED</b><span>진행 완료</span></li>
+<li><time>12/16</time><b>디지털·Blink</b><span>덱 준비</span></li>
+<li><time>12/23</time><b>버튼·가변저항</b><span>덱 준비</span></li>
+<li><time>12/30</time><b>조이스틱·화면</b><span>계획</span></li>
+<li><time>1/6</time><b>부저·35가닥 점검</b><span>계획</span></li>
+<li><time>1/13</time><b>게임 만들기 1</b><span>계획</span></li>
+<li><time>1/20</time><b>게임 만들기 2</b><span>계획</span></li>
+<li><time>1/27</time><b>시연·발표</b><span>계획</span></li>
+</ol></section>
 
-<section class="sec"><div><span class="idx">02</span><h2 class="h2">산출물</h2></div><div></div></section>
-<h3 class="subh">회차별 산출물</h3>
-<div class="invwrap"><table class="inv">
-<thead><tr><th>회차</th><th>날짜</th><th>주제</th><th>실습</th><th>산출물</th></tr></thead>
-<tbody>
-<tr><td>1주</td><td>12/9</td><td>브레드보드 읽기 · 전원 · LED · 업로드 원리</td><td>3D 실습 앱에서 구멍 이름 읽기, 숨은 연결 찾기, 선 10가닥과 LED 2개 꽂기</td><td>화면에서 완성한 LED 회로 (진행함)</td></tr>
-<tr><td>2주</td><td>12/16</td><td>디지털 0/1 · 풀업 · 가변저항 개념, 실물 선 10가닥</td><td>Pico 꽂기, 전원선, LED 2개, 첫 업로드(Blink)</td><td>깜빡이는 LED 2개 (덱 준비, 아직 진행 전)</td></tr>
-<tr><td>3주</td><td>12/23</td><td>버튼 · 가변저항</td><td>버튼 4개, 가변저항, 점검 프로그램 업로드</td><td>버튼 점검 통과 (덱 준비, 아직 진행 전)</td></tr>
-<tr><td>4주</td><td>12/30</td><td>조이스틱 · 컬러 화면 (계획)</td><td>조이스틱 5선, TFT 8선</td><td>화면 표시 (계획)</td></tr>
-<tr><td>5주</td><td>1/6</td><td>부저 · 35가닥 점검 · 완성 게임 · Claude Code 폴더 열기 (계획)</td><td>전체 점검, 완성 게임 올리기</td><td>점검표 35개 통과 (계획)</td></tr>
-<tr><td>6주</td><td>1/13</td><td>게임 만들기 1: 기획 한 장, 첫 판 (계획)</td><td>요청 문장으로 예제 게임 바꾸기</td><td>기획 한 장, 첫 판 (계획)</td></tr>
-<tr><td>7주</td><td>1/20</td><td>게임 만들기 2: 요소 더하기, 짝 테스트 (계획)</td><td>플레이테스트, 고치기</td><td>고친 게임 (계획)</td></tr>
-<tr><td>8주</td><td>1/27</td><td>시연 · 1분 발표 · 서로 플레이 · 정리 (계획)</td><td>발표, 성찰</td><td>내 게임, 성찰지 (계획)</td></tr>
-</tbody></table></div>
-<p class="small muted" style="margin-top:10px">4~8주는 진행 예정 계획입니다.</p>
-<h3 class="subh">수업 화면</h3>
-<div class="shots">
-<figure class="shot"><img src="../img/courses-vibe-manufacturing-01.webp" alt="1주차 덱: 브레드보드 속 숨은 연결 장. 열 번호와 줄 글자가 표시된 판 그림"><figcaption>1주차 · 브레드보드 속 숨은 연결 (구멍을 누르면 이어진 구멍이 빛나는 장, 학교명 가림)</figcaption></figure>
-<figure class="shot"><img src="../img/courses-vibe-manufacturing-02.webp" alt="1주차 덱: 저항 220옴이면 전류가 약 5.9mA임을 슬라이더로 보여 주는 장"><figcaption>1주차 · 저항은 왜 꽂을까요 (슬라이더로 저항을 바꾸며 전류 확인, 학교명 가림)</figcaption></figure>
-<figure class="shot"><img src="../img/courses-vibe-manufacturing-03.webp" alt="1주차 덱: 다음 주에 꽂을 선 10가닥 표"><figcaption>1주차 · 선 10가닥 표 (구멍 이름과 길이로 읽는 배선표, 학교명 가림)</figcaption></figure>
-<figure class="shot"><img src="../img/courses-vibe-manufacturing-04.webp" alt="2주차 덱: 버튼과 풀업 저항 회로와 표"><figcaption>2주차 덱 · 버튼과 풀업 (저항을 빼 보며 GP2 값 비교, 학교명 가림, 수업 전 준비본)</figcaption></figure>
-<figure class="shot"><img src="../img/courses-vibe-manufacturing-05.webp" alt="3주차 덱: 가변저항 다리 3개와 읽는 숫자 2048"><figcaption>3주차 덱 · 가변저항 다리 3개 (손잡이를 돌려 숫자 변화 확인, 학교명 가림, 수업 전 준비본)</figcaption></figure>
-<figure class="shot"><img src="../img/courses-vibe-manufacturing-06.webp" alt="35가닥을 배선한 시제품. 컬러 화면에 CAT JUMP 게임 화면이 켜져 있음"><figcaption>시제품 · 35가닥 배선 후 컬러 화면에서 게임 실행 (2026-11-27, 배경 일부 가림)</figcaption></figure>
-</div>
-<h3 class="subh">결과</h3>
-<ul class="sq">
-<li>덱 3종 114쪽 (1주차 46쪽 · 2주차 36쪽 · 3주차 32쪽) + 3D 실습 앱을 직접 제작.</li>
-<li>시제품에서 게임(W9)이 실물로 36fps 동작한 것을 확인했습니다.</li>
-<li>12/9 1주차 수업 완료. 학생이 3D 화면에서 선 10가닥을 꽂는 방식으로 진행했습니다.</li>
-</ul>
+<section class="d-sec"><h2><i>02</i>수업 흐름</h2>
+<div class="d-flow"><div><b>시제품</b><span>Pico · TFT · 조이스틱 배선</span></div><div><b>덱 + 3D 앱</b><span>Claude Code로 제작</span></div><div><b>수업</b><span>1교시 개념, 2교시 꽂기</span></div><div><b>학생 게임</b><span>요청 문장으로 내 게임</span></div></div></section>
 
-<section class="sec"><div><span class="idx">03</span><h2 class="h2">형식·시간</h2></div><div></div></section>
-<div class="kpis">
-  <div><span class="num">8<small>주</small></span><span class="label">수요일 13:10–15:00 · 12/9 시작 · 마지막 회차 1/27 (계획)</span></div>
-  <div><span class="num">9<small>명</small></span><span class="label">고등학생 (수강신청 기준) · 1인 1세트</span></div>
-  <div class="ink"><span class="num">35<small>가닥</small></span><span class="label">학생이 꽂는 배선 · 5주까지 누적</span></div>
-  <div class="grey"><span class="num">1<small>주 진행</small></span><span class="label">2026-12-15 기준 · 2·3주차 덱 준비 완료</span></div>
-</div>
-<div class="invwrap"><table class="inv"><tbody>
-<tr><td>대상</td><td>고등학생 9명</td></tr>
-<tr><td>기간·회차</td><td>2026-12-09부터 매주 수요일 8회 (12/9 · 12/16 · 12/23 · 12/30 · 1/6 · 1/13 · 1/20 · 1/27), 휴강 없음으로 계획</td></tr>
-<tr><td>시간</td><td>13:10–15:00. 1교시 이론 50분 → 쉬는 시간 10분 → 2교시 실습 50분</td></tr>
-<tr><td>인원·키트</td><td>9명, 1인 1세트 실습. Pico · 컬러 TFT · 조이스틱 · 버튼 4 · 가변저항 · 부저 · LED 2 · 브레드보드 · 단선 점퍼 키트</td></tr>
-<tr><td>장소 유형</td><td>학생 Windows 노트북을 쓰는 교실 수업</td></tr>
-<tr><td>역할</td><td>과정 설계, 시제품 제작, 강의 덱·3D 실습 앱 제작, 강의.</td></tr>
-<tr><td>직전 과정</td><td>같은 학생들과 진행한 5회 바이브코딩 과정(11/4~12/2)에서 이어지는 다음 단계</td></tr>
-</tbody></table></div>
-<h3 class="subh">AI 도구와 운영 방식</h3>
-<ul class="sq">
-<li><b>학생 측</b>: 학생은 코드를 타이핑하지 않습니다. Windows 노트북의 Claude Code에 요청 문장을 보내 예제 게임을 자기 게임으로 바꿉니다. 배선과 점검은 손으로 합니다.</li>
-<li><b>강사 측</b>: Claude Code로 8주 계획서를 HTML 강의 덱과 3D 실습 앱(three.js)으로 제작해 단일 파일로 배포합니다. 문장 규칙 검토는 다른 모델(Gemini)로 교차 확인했습니다.</li>
-<li><b>주차별 공통 구성</b>: 1교시에 개념 하나(전류 길 · 0과 1 · 분압 · 좌표 등)를 다루고, 마지막 10분에 당일 배선할 선을 미리 확인합니다. 2교시에 손으로 직접 확인합니다.</li>
-<li><b>단계 점검</b>: 점검 프로그램(배선닥터)으로 미동작 구간을 찾는 "증상, 의심, 확인" 순서를 지도합니다. 기본 과제는 전원 수행하고, 도전 과제는 조기 완료 학생이 진행합니다.</li>
-<li><b>키트</b>: 시제품은 35가닥으로 직접 배선해 컬러 화면에서 게임이 동작하는 것까지 실물로 확인했습니다(11/27). 학생 키트 10세트를 준비했습니다.</li>
-</ul>
-<div class="flow" style="margin-top:14px">
-  <div class="st"><b>시제품</b>Pico · TFT · 조이스틱 · 버튼 4개 배선</div><div class="ar"></div>
-  <div class="st dk"><b>Claude Code</b>8주 계획서 → 주차별 HTML 덱 + 3D 실습 앱</div><div class="ar"></div>
-  <div class="st"><b>수업</b>1교시 개념 → 2교시 꽂기 · 업로드(uf2)</div><div class="ar"></div>
-  <div class="st hi"><b>학생</b>요청 문장으로 내 게임 만들기 (6~7주 계획)</div>
-</div>
+<section class="d-sec"><h2><i>03</i>수업 화면</h2>
+<div class="d-gal"><figure><img src="../img/courses-vibe-manufacturing-01.webp" alt="1주차 덱: 브레드보드 속 숨은 연결 장"><figcaption>1주차 · 브레드보드 속 숨은 연결</figcaption></figure><figure><img src="../img/courses-vibe-manufacturing-02.webp" alt="1주차 덱: 저항 220옴이면 전류가 약 5.9mA임을 슬라이더로 보여 주는 장"><figcaption>1주차 · 슬라이더로 저항·전류 확인</figcaption></figure></div></section>
 
-<section class="sec"><div><span class="idx">04</span><h2 class="h2">문의</h2></div><div></div></section>
-<p class="ask">이 과정의 강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="../portfolio.pdf">포트폴리오 PDF</a></p>
-
-<p><a class="back" href="../index.html#courses">← 목록으로</a></p>
+<p class="d-ask">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a></p>
+<a class="back" href="../index.html#courses">← 강의 실적 목록</a>
 
 </main>
-<footer class="foot"><div class="wrap"><div class="who"><b>배수종</b><div class="aff"><img class="wb" src="../fonts/willbyte-logo.svg" alt="Willbyte"><span>AI 활용 강사 · 경북대학교 국어국문학과 (휴학 중)</span></div><p class="small muted" style="margin:6px 0 0">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="../portfolio.pdf">포트폴리오 PDF</a> · <a href="https://mrtmi-0315.github.io/ai-portfolio/">웹 포트폴리오</a></p></div></div></footer>
+<footer class="foot"><div class="wrap"><div class="who"><b>배수종</b><div class="aff"><img class="wb" src="../fonts/willbyte-logo.svg" alt="Willbyte"><span>개발 리드 · 교육 총괄 · 경북대학교 국어국문학과</span></div><p class="small muted" style="margin:6px 0 0">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="https://mrtmi-0315.github.io/ai-portfolio/">웹 포트폴리오</a></p></div></div></footer>
 </body>
 </html>
