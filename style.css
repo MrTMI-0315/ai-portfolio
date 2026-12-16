@@ -232,12 +232,17 @@ table.inv tr:has(td)>th{font-size:.875rem;font-weight:600;color:var(--navy);text
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 /* A4 인쇄: 본문 10.5pt, 여백 16mm */
+.printonly{display:none}
 @media print{
   @page{size:A4;margin:14mm}
   html{font-size:10.5pt}
   body{background:#fff;line-height:1.5}
   .wrap{max-width:none;padding:0}
-  .top,.hero .cta,.back,.noprint{display:none!important}
+  .top,.hero .cta:not(.mail),.back,.noprint,.cc .more,#archive .tg,#system .cc.wide{display:none!important}
+  .printonly{display:block;font-size:.85rem;line-height:1.7}
+  .foot{margin-top:14px;padding:10px 0 0;break-inside:avoid}.foot .who{gap:2px}.foot .mt{display:none}
+  .sys{margin-bottom:8px}
+  .hero .cta.mail{border:0;padding:0;background:none;color:inherit;font-weight:600}
   .card,.kpis>div,.sys>div,.cc,figure.shot,.fr-b .win,.fr-p{box-shadow:none}
   .sec{padding-top:18px}.sec .h1{font-size:1.6rem}
   .hero{padding:0 0 8px;grid-template-columns:1.3fr 1fr;gap:18px}
@@ -254,6 +259,6 @@ table.inv tr:has(td)>th{font-size:.875rem;font-weight:600;color:var(--navy);text
   .fr-b{padding:6px}
   .fr-p{width:150px;border-width:6px;border-radius:22px}
   .cc,.kpis>div,.sys>div,tr,figure{break-inside:avoid}
-  .sec,h2,h3{break-after:avoid}
-  .sec,.sec>div{break-inside:avoid}
+  h2,h3,.sec .h1{break-after:avoid}
+  .tg:not(.c4) .cc .fr-d{aspect-ratio:16/6.5}
 }

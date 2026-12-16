@@ -20,7 +20,7 @@
   <div><span class="lv">3 · 프로젝트 세션</span><span class="nm">herdr 탭 · tmux</span>
     <span class="it">프로젝트별 Claude 세션</span><span class="it">Codex (구현·비평)</span><span class="it">agy · Gemini (비평)</span><span class="it">OpenCode (실험)</span></div>
   <div><span class="lv">4 · 도구층</span><span class="nm">스킬 · 훅 · 에이전트 · CLI</span>
-    <span class="it">직접 만든 스킬 (03절)</span><span class="it">훅 3 · 에이전트 5 · CLI 3</span><span class="it">작업 기억 claude-mem · 메모리 61건</span><span class="it">커넥터 Slack · Canva · Drive · Notion</span></div>
+    <span class="it">직접 만든 스킬 (03절)</span><span class="it">훅 3 · 에이전트 5 · CLI 3</span><span class="it">작업 기억 claude-mem</span><span class="it">커넥터 Slack · Canva · Drive · Notion</span></div>
   <div><span class="lv">5 · 결과물</span><span class="nm">강의·제품·연재</span>
     <span class="it">덱 PDF · PPTX · 키트</span><span class="it">앱 · 웹 페이지</span><span class="it">예약 자동화 4종</span></div>
 </div>
@@ -35,7 +35,7 @@
         <tr><td><span class="mine"></span>kakao-me</td><td>CLI</td><td>터미널에서 카카오톡 "나에게 보내기"</td><td>11-29~</td></tr>
         <tr><td><span class="mine"></span>oc-spend</td><td>CLI</td><td>OpenCode 월 예산 대비 지출 합산</td><td>11-10~</td></tr>
         <tr><td><span class="mine"></span>slack-confirm</td><td>훅</td><td>Slack 게시 전 보낼 원문을 보여 주고 승인받지 않으면 차단</td><td>12-02~</td></tr>
-        <tr><td><span class="mine"></span>delegate-guard</td><td>훅</td><td>메인 세션이 직접 읽는 양을 재서 하위 에이전트 위임을 권함 (테스트 포함)</td><td>14,532줄 기록</td></tr>
+        <tr><td><span class="mine"></span>delegate-guard</td><td>훅</td><td>메인 세션이 직접 읽는 양을 재서 하위 에이전트 위임을 권함 (테스트 포함)</td><td></td></tr>
         <tr><td><span class="mine"></span>load-handoff</td><td>훅</td><td>대화를 비운 뒤 직전 인계 문서를 한 번 주입</td><td>10-28~</td></tr>
         <tr><td><span class="mine"></span>scout</td><td>에이전트</td><td>Haiku · 긴 파일·로그 1차 요약</td><td rowspan="5">역할별 모델 분담</td></tr>
         <tr><td><span class="mine"></span>explorer</td><td>에이전트</td><td>Sonnet · 저장소 탐색, 결론만 반환</td></tr>
@@ -56,10 +56,10 @@
         <tr><td><span class="mine"></span>print-sync</td><td>예약</td><td>3D 프린터 출력 기록·원가 자동 수집</td><td>10분마다</td></tr>
         <tr><td><span class="mine"></span>reminder</td><td>예약</td><td>일회성 카카오톡 알림 (실행 후 스스로 삭제)</td><td>1회</td></tr>
         <tr><td><span class="mine"></span>CLAUDE.md</td><td>규칙</td><td>가정 밝히기 · 최소 변경 · 실행으로 검증 · 외부 전송 승인 · 결론 먼저 보고</td><td>모든 세션</td></tr>
-        <tr><td><span class="mine"></span>메모리</td><td>규칙</td><td>38개 프로젝트에 61건 (피드백 39 · 프로젝트 9 · 참고 8 · 사용자 5)</td><td>세션 시작</td></tr>
-        <tr><td>claude-mem</td><td>외부+설정</td><td>세션을 관찰해 다음 세션에 맥락 회수 · 관찰 16,001건</td><td>상시</td></tr>
+        <tr><td><span class="mine"></span>메모리</td><td>규칙</td><td>프로젝트별 피드백·결정 기록</td><td>세션 시작</td></tr>
+        <tr><td>claude-mem</td><td>외부+설정</td><td>세션을 관찰해 다음 세션에 맥락 회수</td><td>상시</td></tr>
         <tr><td>herdr</td><td>외부+설정</td><td>탭마다 에이전트 세션, 승인 대기 세션을 위로 정렬</td><td>상시</td></tr>
-        <tr><td>커넥터</td><td>외부</td><td>Slack 368 · Canva 31 · Drive 18 · Notion 8회 호출, 브라우저 자동화 1,700회+</td><td>필요 시</td></tr>
+        <tr><td>커넥터</td><td>외부</td><td>Slack · Canva · Drive · Notion, 브라우저 자동화</td><td>필요 시</td></tr>
       </tbody>
     </table></div>
     </div>
@@ -76,6 +76,6 @@
 <p><a class="back" href="index.html#system">← 작업 체계</a></p>
 
 </main>
-<footer class="foot"><div class="wrap"><div class="who"><b>배수종</b><div class="aff"><img class="wb" src="fonts/willbyte-logo.svg" alt="Willbyte"><span>AI 활용 강사 · 경북대학교 국어국문학과 (휴학 중)</span></div><p class="small muted" style="margin:6px 0 0">강의 문의는 Willbyte를 통해 받습니다 · <a href="portfolio.pdf">포트폴리오 PDF</a> · <a href="https://mrtmi-0315.github.io/ai-portfolio/">웹 포트폴리오</a></p></div></div></footer>
+<footer class="foot"><div class="wrap"><div class="who"><b>배수종</b><div class="aff"><img class="wb" src="fonts/willbyte-logo.svg" alt="Willbyte"><span>AI 활용 강사 · 경북대학교 국어국문학과 (휴학 중)</span></div><p class="small muted" style="margin:6px 0 0">강의 문의 <a href="mailto:sjbae@willbyte.ai">sjbae@willbyte.ai</a> · <a href="portfolio.pdf">포트폴리오 PDF</a> · <a href="https://mrtmi-0315.github.io/ai-portfolio/">웹 포트폴리오</a></p></div></div></footer>
 </body>
 </html>
