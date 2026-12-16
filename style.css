@@ -81,9 +81,10 @@ h1,h2,h3,h4,h5{margin:0;font-weight:700;letter-spacing:-.03em;color:var(--navy)}
 .hero h1{margin:28px 0 0;font-size:clamp(2.75rem,6.4vw,4.75rem);line-height:1.08;color:var(--navy)}
 .cc .made{font-size:.8125rem;line-height:1.45;color:var(--text);margin:2px 0 0}
 .cc .made b{color:var(--accent-strong);font-weight:600;margin-right:8px}
-.kpis.band{margin:8px 0 0;padding:22px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.kpis.band{grid-template-columns:repeat(3,1fr);margin:8px 0 0;padding:22px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
 .kpis.band>div{background:none;box-shadow:none;border:0;border-radius:0;border-left:1px solid var(--border);padding:2px 24px}
 .kpis.band>div:first-child{border-left:0;padding-left:0}
+@media (max-width:560px){.kpis.band .num{font-size:1.9rem}.kpis.band>div{padding:2px 12px}}
 .subh{margin:32px 0 14px;font-size:1.125rem;font-weight:700;color:var(--navy);letter-spacing:-.02em}
 .prob li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:6px 24px;padding:6px 0}
 .prob li b{color:var(--navy)}.prob li span{color:var(--text-muted)}
@@ -228,7 +229,6 @@ table.inv tr:has(td)>th{font-size:.875rem;font-weight:600;color:var(--navy);text
   .hero{grid-template-columns:1fr}
   .tg,.tg.c4{grid-template-columns:repeat(2,1fr)}
   .kpis{grid-template-columns:repeat(2,1fr)}
-  .kpis.band>div:nth-child(odd){border-left:0;padding-left:0}
   .sys,.sys.s4{grid-template-columns:repeat(2,1fr)}
   .sys>div::after{display:none}
 }
