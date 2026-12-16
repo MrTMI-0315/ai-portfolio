@@ -12,10 +12,10 @@
 <main class="wrap page ">
 <section class="sec"><div><span class="idx">COURSE / vibe-manufacturing</span><h1 class="h1">Vibe Manufacturing 브레드보드 게임기</h1></div><div><p class="h3">배선은 손으로, 코드는 AI에게 맡기는 8주 과정입니다. 학생이 Pico 게임기를 직접 배선하고, 요청 문장으로 자기 게임을 만들어 올립니다.</p></div></section>
 
-<section class="sec"><div><span class="idx">01</span><h2 class="h2">해결하는 문제</h2></div><div></div></section>
+<section class="sec"><div><span class="idx">01</span><h2 class="h2">설계 배경</h2></div><div></div></section>
 <ul class="sq prob">
-  <li><b>코딩만 하는 AI 수업은 화면 안에서 끝난다</b><span>→ 손으로 배선한 Pico 게임기에 요청 문장으로 만든 자기 게임을 올리기</span></li>
-  <li><b>배선 원리를 모르면 따라 꽂기만 한다</b><span>→ 저항·전류를 슬라이더로 확인하고, 3D 실습 앱에서 선을 먼저 꽂아 본 뒤 실물 배선</span></li>
+  <li><b>화면 안에서 끝나는 기존 AI 코딩 수업</b><span>→ 손으로 배선한 Pico 게임기에 요청 문장으로 제작한 개인 게임 탑재</span></li>
+  <li><b>원리 이해 없는 단순 배선 따라 하기</b><span>→ 슬라이더로 저항·전류를 확인하고 3D 실습 앱에서 사전 배선한 뒤 실물 배선 진행</span></li>
 </ul>
 
 <section class="sec"><div><span class="idx">02</span><h2 class="h2">산출물</h2></div><div></div></section>
@@ -46,7 +46,7 @@
 <ul class="sq">
 <li>덱 3종 114쪽 (1주차 46쪽 · 2주차 36쪽 · 3주차 32쪽) + 3D 실습 앱을 직접 제작.</li>
 <li>시제품에서 게임(W9)이 실물로 36fps 동작한 것을 확인했습니다.</li>
-<li>12/9 1주차 수업 진행. 학생이 3D 화면으로 선 10가닥을 꽂는 방식으로 진행했습니다.</li>
+<li>12/9 1주차 수업 완료. 학생이 3D 화면에서 선 10가닥을 꽂는 방식으로 진행했습니다.</li>
 </ul>
 
 <section class="sec"><div><span class="idx">03</span><h2 class="h2">형식·시간</h2></div><div></div></section>
@@ -67,11 +67,11 @@
 </tbody></table></div>
 <h3 class="subh">AI 도구와 운영 방식</h3>
 <ul class="sq">
-<li><b>학생 쪽</b>: 학생은 코드를 타이핑하지 않습니다. Windows 노트북의 Claude Code에 요청 문장을 보내 예제 게임을 자기 게임으로 바꿉니다. 배선과 점검은 손으로 합니다.</li>
-<li><b>강사 쪽</b>: Claude Code로 8주 계획서를 HTML 강의 덱과 3D 실습 앱(three.js)으로 만들고, 한 파일로 배포합니다. 문장 규칙 검토는 다른 모델(Gemini)에게 맡겨 교차 확인했습니다.</li>
-<li><b>매주 같은 틀</b>: 1교시에 개념 하나(전류 길 · 0과 1 · 분압 · 좌표 등)를 다루고, 끝 10분에 오늘 꽂을 선을 미리 읽습니다. 2교시에 손으로 확인합니다.</li>
-<li><b>단계 점검</b>: 점검 프로그램(배선닥터)으로 켜지지 않는 곳을 찾는 "증상, 의심, 확인" 순서를 가르칩니다. 기본 과제는 모두, 도전 과제는 빨리 끝난 학생이 합니다.</li>
-<li><b>키트</b>: 시제품은 35가닥으로 직접 배선해 컬러 화면에서 게임이 도는 것까지 실물로 확인했습니다(11/27). 학생 키트 10세트를 준비했습니다.</li>
+<li><b>학생 측</b>: 학생은 코드를 타이핑하지 않습니다. Windows 노트북의 Claude Code에 요청 문장을 보내 예제 게임을 자기 게임으로 바꿉니다. 배선과 점검은 손으로 합니다.</li>
+<li><b>강사 측</b>: Claude Code로 8주 계획서를 HTML 강의 덱과 3D 실습 앱(three.js)으로 제작해 단일 파일로 배포합니다. 문장 규칙 검토는 다른 모델(Gemini)로 교차 확인했습니다.</li>
+<li><b>주차별 공통 구성</b>: 1교시에 개념 하나(전류 길 · 0과 1 · 분압 · 좌표 등)를 다루고, 마지막 10분에 당일 배선할 선을 미리 확인합니다. 2교시에 손으로 직접 확인합니다.</li>
+<li><b>단계 점검</b>: 점검 프로그램(배선닥터)으로 미동작 구간을 찾는 "증상, 의심, 확인" 순서를 지도합니다. 기본 과제는 전원 수행하고, 도전 과제는 조기 완료 학생이 진행합니다.</li>
+<li><b>키트</b>: 시제품은 35가닥으로 직접 배선해 컬러 화면에서 게임이 동작하는 것까지 실물로 확인했습니다(11/27). 학생 키트 10세트를 준비했습니다.</li>
 </ul>
 <div class="flow" style="margin-top:14px">
   <div class="st"><b>시제품</b>Pico · TFT · 조이스틱 · 버튼 4개 배선</div><div class="ar"></div>
