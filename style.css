@@ -372,3 +372,27 @@ body.dt{--bg:#F1F1EF;--pri:#0F4FD9;--soft:#DCE6FB;--line:#D6D8DC;--ink:#111214;-
 @media print{.clist a{padding:8px 16px;break-inside:avoid}.how{break-inside:avoid}}
 @media print{.how ol{grid-template-columns:repeat(4,1fr)}.how li:not(:last-child)::after{display:block}.clist a{grid-template-columns:110px 1.5fr 1fr 1.3fr;gap:12px;padding:6px 14px}.clist a>*:not(i){grid-column:auto}.clist i{display:none}}
 @media print{.sec{break-inside:avoid;break-after:avoid}}
+
+/* 비포·애프터 */
+.ba{margin-top:24px}
+.ba-g{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:10px}
+.ba-g>a{display:block;padding:12px;text-decoration:none;color:var(--text)}
+.ba-i{display:grid;grid-template-columns:1fr 20px 1fr;align-items:center;gap:6px}
+.ba-i figure{margin:0}
+.ba-i img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-item);background:var(--surface-2)}
+.ba-i figcaption{font-size:.75rem;font-weight:600;color:var(--text-muted);margin-top:6px}
+.ba-i i{font-style:normal;color:var(--accent);font-weight:700;text-align:center}
+.ba-g p{margin:10px 4px 2px;font-size:.875rem;color:var(--text-muted);line-height:1.5}
+.ba-g p b{display:block;font-size:1rem;color:var(--navy)}
+@media (max-width:760px){.ba-g{grid-template-columns:1fr}}
+@media print{.ba{break-inside:avoid}}
+
+/* 실행 기록 영상 */
+.demo{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:center;margin-top:24px;padding:14px}
+.demo video,.demo img{width:100%;aspect-ratio:16/9;border-radius:var(--r-item);background:#0f1b3d}
+.demo h2{font-size:1.25rem;margin:4px 0 8px}
+.demo p:not(.label){font-size:.9375rem;color:var(--text-muted);line-height:1.6}
+.demo a{font-size:.875rem;font-weight:600}
+@media (max-width:760px){.demo{grid-template-columns:1fr}}
+@media print{.demo video{display:none}.demo{break-inside:avoid}}
+@media print{.demo{grid-template-columns:1fr 1.2fr;padding:10px;gap:16px}.ba-g{grid-template-columns:1fr 1fr}.ba-i img{aspect-ratio:4/3}}
