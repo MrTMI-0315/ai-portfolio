@@ -345,3 +345,30 @@ body.dt{--bg:#F1F1EF;--pri:#0F4FD9;--soft:#DCE6FB;--line:#D6D8DC;--ink:#111214;-
   .dt .d-facts{grid-template-columns:1fr 1fr}
   .dt .d-facts>div:nth-child(odd){border-left:0;padding-left:0}
 }
+
+/* AI로 일하는 방식 띠 */
+.how{margin-top:28px}
+.how ol{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.how li{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-item);padding:16px 16px 14px;display:flex;flex-direction:column;gap:4px}
+.how li:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--accent);font-weight:700;line-height:1;z-index:1}
+.how b{color:var(--navy);font-size:1rem}
+.how b i{font-style:normal;color:var(--accent);margin-right:6px}
+.how span{font-size:.875rem;line-height:1.5;color:var(--text-muted);flex:1}
+.how a{font-size:.8125rem;font-weight:600}
+.how li:last-child{background:var(--accent-strong);border-color:var(--accent-strong)}
+.how li:last-child b,.how li:last-child b i,.how li:last-child span,.how li:last-child a{color:#fff}
+@media (max-width:760px){.how ol{grid-template-columns:1fr 1fr}.how li::after{display:none}}
+
+/* 강의 실적 목록 */
+.clist{margin-top:24px;overflow:hidden;padding:0}
+.clist a{display:grid;grid-template-columns:150px 1.5fr 1fr 1.3fr 16px;gap:16px;align-items:center;padding:16px 24px;text-decoration:none;color:var(--text);border-top:1px solid var(--border)}
+.clist a:first-child{border-top:0}
+.clist a:hover{background:var(--surface-2)}
+.clist .d{font-size:.8125rem;font-weight:600;color:var(--accent-strong)}
+.clist b{font-size:1.0625rem;color:var(--navy);line-height:1.35}
+.clist .w,.clist .m{font-size:.875rem;line-height:1.45;color:var(--text-muted)}
+.clist i{font-style:normal;color:var(--accent);font-weight:700}
+@media (max-width:760px){.clist a{grid-template-columns:1fr 16px;gap:2px 12px;padding:14px 18px}.clist a>*:not(i){grid-column:1}.clist i{grid-column:2;grid-row:1/5}}
+@media print{.clist a{padding:8px 16px;break-inside:avoid}.how{break-inside:avoid}}
+@media print{.how ol{grid-template-columns:repeat(4,1fr)}.how li:not(:last-child)::after{display:block}.clist a{grid-template-columns:110px 1.5fr 1fr 1.3fr;gap:12px;padding:6px 14px}.clist a>*:not(i){grid-column:auto}.clist i{display:none}}
+@media print{.sec{break-inside:avoid;break-after:avoid}}
