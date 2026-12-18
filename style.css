@@ -174,7 +174,7 @@ a.cc:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 /* 작업 체계 */
 .orch{margin:24px 0 0}.orch svg{display:block;width:100%;height:auto;font-family:var(--sans)}.orch svg.v{display:none;max-width:420px;margin:0 auto}
 @media (max-width:700px){.orch svg.h{display:none}.orch svg.v{display:block}}
-@media print{.orch{margin-top:10px;break-inside:avoid}.orch svg.h{display:block;max-width:74%;margin:0 auto}.orch svg.v{display:none}#archive>.sec{break-inside:avoid}}
+@media print{.orch{margin-top:10px;break-inside:avoid}.orch svg.h{display:block;max-width:55%;margin:0 auto}.orch svg.v{display:none}#archive>.sec{break-inside:avoid}}
 .sys{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--gap);margin-top:24px}
 .sys>div{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-card);box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:8px;position:relative;min-width:0}
 .sys>div:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:50%;margin-top:-10px;width:12px;text-align:center;font-weight:600;color:var(--accent);z-index:1;line-height:20px;font-size:.875rem}
@@ -281,7 +281,7 @@ table.inv tr:has(td)>th{font-size:.875rem;font-weight:600;color:var(--navy);text
   .fr-p{width:150px;border-width:6px;border-radius:22px}
   .cc,.kpis>div,.sys>div,tr,figure{break-inside:avoid}
   h2,h3,.sec .h1{break-after:avoid}
-  .tg:not(.c4) .cc .fr-d{aspect-ratio:16/6.5}
+  .tg:not(.c4) .cc .fr-d{aspect-ratio:16/6.5}#skills .cc .fr-d{display:none}
 }
 
 /* ── 상세 페이지 (design-guide/product-ui: 회백색 바탕, 1px 선, 로열 블루 한 색) ── */
